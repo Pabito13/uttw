@@ -1,3 +1,4 @@
+# Publish the React/Vite project in "uttw-site 6" rather than the legacy root files.
 name: Deploy website to GitHub Pages
 
 on:
