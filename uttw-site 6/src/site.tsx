@@ -6,7 +6,7 @@ import { getSchedule, schedules } from "./data";
 const PHONE = "606 891 989";
 const PHONE_LINK = "tel:+48606891989";
 const EMAIL = "twolski30@wp.pl";
-const CONTACT_FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzOqwCAoBRvZ6XsDoCkn35BWdqC8GOSbHCBtoeN5SlYOdtc5MfRxk9s-aR8gMBKJPxXhg/exec";
+const CONTACT_FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbyDtioLQPO6NIB3VCeL-Vpqhu8NosQoL-ctZd3lsjtBIGELqbi1ezX4df96bKEHNMzrXg/exec";
 const CONTACT_FORM_MESSAGE_SOURCE = "cybernivo-contact-form";
 
 function BrandMark({ compact = false }: { compact?: boolean }) {
